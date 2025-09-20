@@ -1,0 +1,23 @@
+[
+    {
+        "id": 2,
+        "tugas": "SQL Modul 2",
+        "deadline": "2025-09-30",
+        "status": "Belum"
+    },
+    {
+        "tugas": "Pemweb Web Sederhana",
+        "deadline": "2025-09-20",
+        "status": "Selesai"
+    },
+    {
+        "tugas": "ASD Modul 4",
+        "deadline": "2025-09-19",
+        "status": "Selesai"
+    },
+    {
+        "tugas": "PemWeb Prak",
+        "deadline": "2025-09-25",
+        "status": "Belum"
+    }
+]

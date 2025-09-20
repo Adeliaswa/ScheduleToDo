@@ -1,0 +1,18 @@
+[
+    {
+        "matkul": "Algorithm and Data Structure",
+        "hari": "Monday",
+        "jam": "08:45-10:25",
+        "ruang": "F3.16",
+        "dosen": "Bayu Rahayudi S.T.,M.T",
+        "sks": 3
+    },
+    {
+        "matkul": "Pengembangan Aplikasi Web",
+        "hari": "Monday",
+        "jam": "12:30-15:00",
+        "ruang": "F3.6",
+        "dosen": "Rizal Setya Perdana, S.Kom., M.Kom., M.Sc",
+        "sks": 4
+    }
+]
